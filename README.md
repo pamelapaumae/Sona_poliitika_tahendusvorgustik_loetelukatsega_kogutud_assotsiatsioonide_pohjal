@@ -1,6 +1,6 @@
 # Sõna *poliitika* tähendusvõrgustikud loetelukatsega kogutud assotsiatsioonide põhjal
 
-Sõna *poliitika* võrgustikud on vaadatavad Gephi programmis ja Gephi Lite veebilehel. Võrgustikud on loodud magistritöö „Sõna *poliitika* assotsiatsioonid loetelukatse põhjal“ jaoks.
+Võrgustikud on vaadatavad Gephi programmis ja Gephi Lite veebilehel ning loodud magistritöö „Sõna *poliitika* assotsiatsioonid loetelukatse põhjal“ jaoks.
 
 ## Kuidas vaadata
 Klõpsa allolevale lingile. Võrgustik avaneb [Gephi Lite](https://lite.gephi.org) veebilehel,
@@ -18,7 +18,6 @@ Selleks vali "Filters" → klõpsa "Add filter" → vali "Edge attributes" all "
 3. Klõpsa "Open a local file" ja otsi oma kaustast salvestatud GEXF-vormingus fail ning ava see.
 
 
-
-Võrgustikkku saab vaadata ka Gephi programmis. Selleks lae alla GEPHI-vormingus failid ja ava need Gephi programmis. Programmi saab alla laadida [siin](https://gephi.org).
-
-NB! Gephi Lite veebilehel näeb võrgustikke lihtsustatud kujul. Täpsemal kujul võrgustike vaatamiseks tuleb kasutada Gephi programmi.
+NB! Gephi Lite veebilehel näeb võrgustikke lihtsustatud kujul. Täpsemal kujul võrgustike vaatamiseks tuleb kasutada 
+Gephi programmi. Selleks lae alla GEPHI-vormingus failid ja ava need Gephi programmis. Programmi saab alla laadida 
+[siin](https://gephi.org).
