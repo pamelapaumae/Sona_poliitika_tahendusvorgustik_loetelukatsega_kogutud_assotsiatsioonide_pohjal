@@ -1,0 +1,2 @@
+# Sona_poliitika_tahendusvorgustik_loetelukatsega_kogutud_assotsiatsioonide_pohjal
+Sõna poliitika võrgustikud GEPHI- ja GEXF-failidena, vaadatavad Gephi programmis ja Gephi Lite veebilehel
