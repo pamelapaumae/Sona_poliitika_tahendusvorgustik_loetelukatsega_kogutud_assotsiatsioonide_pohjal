@@ -1,2 +1,24 @@
-# Sona_poliitika_tahendusvorgustik_loetelukatsega_kogutud_assotsiatsioonide_pohjal
-Sõna poliitika võrgustikud GEPHI- ja GEXF-failidena, vaadatavad Gephi programmis ja Gephi Lite veebilehel
+# Sõna *poliitika* tähendusvõrgustikud loetelukatsega kogutud assotsiatsioonide põhjal
+
+Sõna *poliitika* võrgustikud on vaadatavad Gephi programmis ja Gephi Lite veebilehel. Võrgustikud on loodud magistritöö „Sõna *poliitika* assotsiatsioonid loetelukatse põhjal“ jaoks.
+
+## Kuidas vaadata
+Klõpsa allolevale lingile. Võrgustik avaneb [Gephi Lite](https://lite.gephi.org) veebilehel,
+midagi pole vaja sel juhul alla laadida. Hiirega konkreetse sõlme peale liikudes on näha, milliste teiste sõnadega on see võrgustikus seotud. Ühtlasi saab vaadata võrgustiku genereerimiseks kasutatud andmetabelit, kui klõpsata võrgustiku kohal nupule "Data".
+- [*Poliitika* võrgustik üldtasandil](https://lite.gephi.org/?file=https://raw.githubusercontent.com/pamelapaumae/Sona_poliitika_vorgustik_loetelukatsega_kogutud_assotsiatsioonide_pohjal/refs/heads/main/1.%20Poliitika%20v%C3%B5rgustik%20%C3%BCldtasandil.gexf)
+- [*Poliitika* võrgustik kitsamal tasandil](https://lite.gephi.org/?file=https://raw.githubusercontent.com/pamelapaumae/Sona_poliitika_vorgustik_loetelukatsega_kogutud_assotsiatsioonide_pohjal/refs/heads/main/2.%20Poliitika%20v%C3%B5rgustik%20kitsamal%20tasandil.gexf)
+
+Küljepaneelist on võimalik tulemusi soovi korral filtreerida, näiteks kuvada üksnes seoseid, mille kaal on 4. 
+Selleks vali "Filters" → klõpsa "Add filter" → vali "Edge attributes" all "Weight" → sisesta "From" lahtris numbriks 4.
+
+
+## Kui võrgustike lingid ei avane, teen nii:
+1. Lae mõlemad GEXF-vormingus failid alla.
+2. Mine [Gephi Lite veebilehele](https://lite.gephi.org/v1.1.2/).
+3. Klõpsa "Open a local file" ja otsi oma kaustast salvestatud GEXF-vormingus fail ning ava see.
+
+
+
+Võrgustikkku saab vaadata ka Gephi programmis. Selleks lae alla GEPHI-vormingus failid ja ava need Gephi programmis. Programmi saab alla laadida [siin](https://gephi.org).
+
+NB! Gephi Lite veebilehel näeb võrgustikke lihtsustatud kujul. Täpsemal kujul võrgustike vaatamiseks tuleb kasutada Gephi programmi.
