@@ -15,7 +15,7 @@ Selleks vali "Filters" → klõpsa "Add filter" → vali "Edge attributes" all "
 ## Kui võrgustike lingid ei avane, tee nii:
 1. Lae mõlemad GEXF-vormingus failid alla.
 2. Mine [Gephi Lite veebilehele](https://lite.gephi.org/v1.1.2/).
-3. Klõpsa "Open a local file" ja otsi oma kaustast salvestatud GEXF-vormingus fail ning ava see.
+3. Klõpsa "Open a local file", otsi oma kaustast salvestatud GEXF-vormingus fail ja ava see.
 
 
 NB! Gephi Lite veebilehel näeb võrgustikke lihtsustatud kujul. Täpsemal kujul võrgustike vaatamiseks tuleb kasutada 
